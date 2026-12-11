@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Destek · Support · Halvet</title>
+    <meta name="description" content="Halvet için destek ve sık sorulan sorular: gece treninde, çözücüyle doğrulanmış dağıtımlarla çevrimdışı pasyans. Support and frequently asked questions for Halvet, an offline solitaire with solver-verified deals." />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <style>
+      :root {
+        --night: #0e1626;
+        --paper: #efe3c6;
+        --edge: #c9b486;
+        --text: #2b1d10;
+        --muted: #6a5335;
+        --stamp: #a8261c;
+        --strip: #e6dcc4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --night: #080d17;
+          --paper: #172033;
+          --edge: #2c3954;
+          --text: #f2ebdd;
+          --muted: #b4ac9c;
+          --stamp: #ff8a7a;
+          --strip: #1f2a40;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { background: var(--night); }
+      body {
+        margin: 0;
+        padding: 2rem 1rem 5rem;
+        background:
+          radial-gradient(ellipse 70% 40% at 50% 0%, rgba(255, 213, 138, 0.18), rgba(255, 213, 138, 0) 70%),
+          var(--night);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        -webkit-text-size-adjust: 100%;
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        background: var(--paper);
+        border: 1px solid var(--edge);
+        border-radius: 8px;
+        padding: 2rem 1.5rem 2.5rem;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+      }
+      header { border-bottom: 1px dashed var(--edge); padding-bottom: 1.4rem; margin-bottom: 2rem; }
+      .head { display: flex; align-items: center; gap: 1rem; margin: 0 0 0.9rem; }
+      .head img { width: 56px; height: 56px; border-radius: 12px; }
+      .wordmark {
+        display: inline-block;
+        transform: rotate(-3deg);
+        border: 3px solid var(--stamp);
+        color: var(--stamp);
+        border-radius: 5px;
+        padding: 0.05rem 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        font-size: 0.95rem;
+        margin: 0;
+      }
+      h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 0.4rem; }
+      h2 { font-size: 1.15rem; margin: 2.1rem 0 0.55rem; letter-spacing: 0.01em; }
+      .updated, .langs { color: var(--muted); font-size: 0.95rem; margin: 0; }
+      .langs a { margin-right: 1rem; }
+      .summary {
+        background: var(--strip);
+        border: 1px solid var(--edge);
+        border-radius: 6px;
+        padding: 1rem 1.2rem;
+        margin: 1.2rem 0 0;
+      }
+      ul { padding-left: 1.3rem; }
+      li { margin: 0.3rem 0; }
+      a { color: var(--stamp); }
+      section + section { border-top: 1px dashed var(--edge); margin-top: 3.5rem; padding-top: 2rem; }
+      footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+      h3 { font-size: 1.02rem; margin: 1.6rem 0 0.35rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="head">
+          <img src="../icon.png" alt="" />
+          <p class="wordmark">HALVET</p>
+        </div>
+        <h1>Destek · Support</h1>
+        <p class="langs"><a href="#tr">Türkçe</a><a href="#en">English</a></p>
+      </header>
+
+      <section id="tr" lang="tr">
+        <div class="summary">
+          Soru, sorun ya da önerin mi var?
+          <a href="mailto:okan.cilingiroglu@gmail.com?subject=Halvet">okan.cilingiroglu@gmail.com</a>
+          adresine yaz. Telefonunun modelini ve uygulamanın sürümünü (mağaza sayfasında yazar)
+          eklersen işimiz kolaylaşır. Bir seferle ilgiliyse sefer numarasını ya da sefer kodunu da
+          yaz. Genellikle birkaç gün içinde cevap veririm.
+        </div>
+
+        <h2>Sık sorulan sorular</h2>
+
+        <h3>Seferler gerçekten kazanılabilir mi?</h3>
+        <p>
+          Numaralı her sefer, uygulamaya girmeden önce bir çözücüyle kazanıldı; kazanan hamleler
+          uygulamanın içinde. Biletteki kondüktör zımbası bunu gösterir. Takılırsan
+          <em>İpucu</em> sıradaki hamleyi nedeniyle birlikte söyler; pes edersen çözümü hamle
+          hamle izleyebilirsin. Yalnızca <em>Rastgele dağıtım</em> doğrulanmamıştır ve
+          çözülemeyebilir.
+        </p>
+
+        <h3>Semafor kırmızı yandı. Ne yapmalıyım?</h3>
+        <p>
+          Sağ üstteki semafor kırmızıysa bu dağıtım artık kazanılamaz. <em>Menü → Sefer raporu</em>
+          yolu hangi hamlenin kapattığını ve yerine ne oynanabileceğini gösterir;
+          <em>"… hamleye dön, oradan devam et"</em> seni yolun açık olduğu son hamleye götürür.
+          Semaforun her hamlede yanmasını istemezsen <em>Ayarlar → Semafor</em> bölümünden
+          <em>Oyun sonunda</em> ya da <em>Kapalı</em> seçebilirsin.
+        </p>
+
+        <h3>İlerlemem nerede saklanıyor?</h3>
+        <p>
+          Ayarların, istatistiklerin, seriler, gece hattı ve ara istasyonlar yalnızca telefonunda
+          durur. Hesap ve bulut yedeği yoktur; uygulamayı silersen ya da verilerini temizlersen
+          ilerlemen de silinir ve başka bir telefona taşınmaz.
+        </p>
+
+        <h3>Reklamları kaldırdım. Yeni telefonda nasıl geri alırım?</h3>
+        <p>
+          Uygulamayı aynı mağaza hesabıyla kur, <em>Reklamları kaldır</em>'ı aç (Ana sayfada ya da
+          Ayarlar'da) ve <em>Satın alınanları geri yükle</em>'ye dokun. "Reklamsız" tek seferlik
+          bir satın almadır ve senindir. İadeleri satın aldığın mağaza yapar (Apple:
+          reportaproblem.apple.com; Google Play: sipariş geçmişin).
+        </p>
+
+        <h3>Reklam görecek miyim?</h3>
+        <p>
+          Yalnızca iki sefer arasında: ilk 3 seferde hiç, sonra en fazla iki seferde bir ve beş
+          dakikada bir. Bir dağıtımın ortasında asla. Ödüllü reklam ve "izle de devam et" yoktur;
+          geri alma, ipucu ve çözüm hiçbir zaman reklama bağlı değildir. "Reklamsız" satın alma
+          bütün reklamları kaldırır.
+        </p>
+
+        <h3>Uyku vagonu nedir?</h3>
+        <p>
+          Gece için sakin bir görünüm: ekran ısınır ve kararır, sesler kısılır ve her üç seferde
+          bir nazikçe mola önerilir. <em>Ayarlar → Uyku vagonu</em> bölümünde <em>Gece</em> seçersen
+          22.00 ile 06.00 arasında kendiliğinden açılır; <em>Hep açık</em> ya da <em>Kapalı</em>
+          da seçebilirsin. Yalnızca cihazın saatine bakar.
+        </p>
+
+        <h3>Oyun sesleri müziğimi keser mi?</h3>
+        <p>
+          Hayır. Kart sesleri, istasyon zili ve tren düdüğü çalan müziğinin üstüne karışır;
+          uygulamada müzik yoktur. iPhone'da sessiz düğmesi açıksa oyun ses çıkarmaz. Sesleri
+          <em>Ayarlar</em>'dan tümüyle kapatabilirsin.
+        </p>
+
+        <h3>Gizlilik</h3>
+        <p><a href="../">Gizlilik politikasını</a> oku.</p>
+      </section>
+
+      <section id="en" lang="en">
+        <div class="summary">
+          Questions, problems or ideas? Write to
+          <a href="mailto:okan.cilingiroglu@gmail.com?subject=Halvet">okan.cilingiroglu@gmail.com</a>.
+          Please mention your phone model and the app version (shown on the store page). If it is
+          about a deal, add its number or deal code. I usually reply within a few days.
+        </div>
+
+        <h2>Frequently asked questions</h2>
+
+        <h3>Can every deal really be won?</h3>
+        <p>
+          Every numbered deal was won by a solver before it went into the app, and the winning
+          moves are inside it. The conductor's punch on the ticket shows it. If you are stuck,
+          <em>Hint</em> tells you the next move and why; if you give up, you can watch the solution
+          move by move. Only a <em>Random deal</em> is unverified and may be unwinnable.
+        </p>
+
+        <h3>The signal turned red. What now?</h3>
+        <p>
+          When the signal at the top right is red, this deal can no longer be won.
+          <em>Menu → Trip report</em> shows which move closed the way and what you could have
+          played instead; <em>"Back to move …, carry on from there"</em> takes you to the last move
+          where the way was open. If you'd rather not see the signal after every move, choose
+          <em>At the end</em> or <em>Off</em> under <em>Settings → Signal</em>.
+        </p>
+
+        <h3>Where is my progress kept?</h3>
+        <p>
+          Your settings, statistics, streaks, the night line and the way stations are kept only on
+          your phone. There is no account and no cloud backup: deleting the app or clearing its
+          data removes your progress, and it does not move to another phone.
+        </p>
+
+        <h3>I removed the ads. How do I get that back on a new phone?</h3>
+        <p>
+          Install the app with the same store account, open <em>Remove ads</em> (on the home screen
+          or in Settings) and tap <em>Restore purchases</em>. "No ads" is a one-time purchase and
+          stays yours. Refunds are handled by the store you bought from (Apple:
+          reportaproblem.apple.com; Google Play: your order history).
+        </p>
+
+        <h3>Will I see ads?</h3>
+        <p>
+          Only between two deals: none in the first 3 deals, then at most one every two deals and
+          five minutes. Never in the middle of a deal. There are no rewarded ads and no "watch to
+          continue"; undo, hints and the solution are never behind an ad. Buying "No ads" removes
+          every ad.
+        </p>
+
+        <h3>What is the sleeper car?</h3>
+        <p>
+          A calm look for the night: the screen grows warm and dim, the sounds go quiet, and every
+          third journey you are gently offered a break. Choose <em>At night</em> under
+          <em>Settings → Sleeper car</em> and it turns on by itself from 22:00 to 06:00; you can also
+          choose <em>Always</em> or <em>Off</em>. It only looks at your device's clock.
+        </p>
+
+        <h3>Will the game sounds stop my music?</h3>
+        <p>
+          No. The card sounds, the station chime and the train whistle mix with the music you are
+          playing; the app has no music of its own. On iPhone, the silent switch mutes the game.
+          You can turn the sounds off entirely in <em>Settings</em>.
+        </p>
+
+        <h3>Privacy</h3>
+        <p>Read the <a href="../">privacy policy</a>.</p>
+      </section>
+
+      <footer>Halvet · Gece treninde pasyans / Solitaire on the night train</footer>
+    </main>
+  </body>
+</html>
